@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sneakers Shop</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">👟 SneakersShop</div>
+    <div class="nav-actions">
+      <input type="text" id="search-input" placeholder="Rechercher..."/>
+      <button id="wishlist-btn">❤️ <span id="wishlist-count">0</span></button>
+      <button id="cart-btn">🛒 <span id="cart-count">0</span></button>
+      <button id="theme-toggle">🌙</button>
+    </div>
+  </nav>
+
+  <!-- FILTRES -->
+  <section class="filters">
+    <button class="filter-btn active" data-category="all">Tous</button>
+    <button class="filter-btn" data-category="running">Running</button>
+    <button class="filter-btn" data-category="lifestyle">Lifestyle</button>
+    <button class="filter-btn" data-category="basketball">Basketball</button>
+  </section>
+
+  <!-- PRODUITS -->
+  <main class="products-grid" id="products-grid"></main>
+
+  <!-- PANIER (sidebar) -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h2>Mon Panier</h2>
+      <button id="close-cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p>Total : <strong id="cart-total">0 DT</strong></p>
+      <button class="btn-checkout">Commander</button>
+    </div>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
